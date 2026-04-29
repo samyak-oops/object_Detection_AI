@@ -1,0 +1,38 @@
+:root {
+  --color-background-primary:   #0f0f0f;
+  --color-background-secondary: #1a1a1a;
+  --color-background-tertiary:  #2a2a2a;
+  --color-border-tertiary:      #2a2a2a;
+  --color-text-primary:         #f0f0f0;
+  --color-text-secondary:       #aaa;
+  --color-text-tertiary:        #555;
+  --border-radius-md:           8px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: sans-serif;
+  background: var(--color-background-primary);
+  color: var(--color-text-primary);
+  min-height: 100vh;
+}
+
+button {
+  cursor: pointer;
+  background: transparent;
+  border: 0.5px solid #444;
+  color: inherit;
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  transition: background 0.15s;
+}
+
+button:hover {
+  background: rgba(255,255,255,0.07);
+}

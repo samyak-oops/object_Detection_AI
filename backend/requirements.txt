@@ -1,0 +1,8 @@
+ultralytics
+fastapi
+uvicorn
+opencv-python
+Pillow
+numpy
+python-multipart
+websockets
